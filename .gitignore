@@ -1,0 +1,5 @@
+.env
+aidr65_memory.json
+__pycache__/
+*.pyc
+.streamlit/
